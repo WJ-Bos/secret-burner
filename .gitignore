@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# The database is created at runtime
+*.db
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# Editors
+.idea/
+.vscode/
+
+# Earlier attempts, kept locally but not part of this project
+old-rate-limiter/
+old-url-shortener/
